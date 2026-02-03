@@ -1,0 +1,20 @@
+# python
+__pycache__/
+*.pyc
+
+# venv
+.venv/
+venv/
+
+# pyinstaller
+build/
+dist/
+*.spec
+
+# macOS
+.DS_Store
+
+# outputs
+WanVideoRuns/
+WanImageRuns/
+*.log
